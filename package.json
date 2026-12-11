@@ -1,0 +1,10 @@
+{
+  "name": "magpie-mmsp-provider",
+  "version": "1.0.0",
+  "description": "Native MMSP (@prismshadow/mmsp / Penguin Go) provider plugin for Magpie",
+  "type": "module",
+  "main": "./mmsp-provider.mjs",
+  "exports": {
+    ".": "./mmsp-provider.mjs"
+  }
+}
